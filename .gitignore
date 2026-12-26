@@ -1,0 +1,17 @@
+# Игнорируем папку сборки CMake
+build/
+cmake-build-debug/
+
+# Игнорируем исполняемые файлы
+*.exe
+*.out
+btree_tests
+
+# Игнорируем файлы IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Игнорируем системные файлы macOS
+.DS_Store
